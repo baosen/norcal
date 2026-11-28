@@ -99,7 +99,7 @@ def notable_dates(year)
 
   # Non-red notable dates
   entries += [
-    [Date.new(year, 1, 21),  "Prinsesse Ingrid Alexandra, #{year - 2004} år"],
+    [Date.new(year, 1, 21),  "Kronprinsesse Ingrid Alexandra, #{year - 2004} år"],
     [Date.new(year, 2, 6),   "Samefolkets dag"],
     [morsdag,                 "Morsdag"],
     [Date.new(year, 2, 14),  "Valentinsdag"],
@@ -114,9 +114,9 @@ def notable_dates(year)
     [Date.new(year, 6, 21),  "Sommersolverv"],
     [Date.new(year, 6, 23),  "Sankthansaften"],
     [Date.new(year, 7, 4),   "Dronning Sonja, #{year - 1937} år"],
-    [Date.new(year, 7, 20),  "Kronprins Haakon, #{year - 1973} år"],
+    [Date.new(year, 7, 20),  "Kong Haakon, #{year - 1973} år"],
     [Date.new(year, 7, 29),  "Olsokdagen"],
-    [Date.new(year, 8, 19),  "Kronprinsesse Mette-Marit, #{year - 1973} år"],
+    [Date.new(year, 8, 19),  "Dronning Mette-Marit, #{year - 1973} år"],
     [Date.new(year, 9, 23),  "Høstjevndøgn"],
     [botsdag,                 "Bots- og bededag"],
     [sommer_slutt,            "Sommertid slutt"],
