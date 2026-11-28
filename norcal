@@ -133,6 +133,8 @@ def notable_dates(year)
     [Date.new(year, 12, 31), "Nyttårsaften"],
   ].map { |date, name| [date, name, false] }
 
+  entries << [Date.new(year, 9, 9), "Kong Harald Vs gravferd 2026", false] if year >= 2026
+
   entries.sort_by { |d, _, _| d }
 end
 
