@@ -59,7 +59,7 @@ norcal --light 2026 # light mode, specific year
 
 ## References
 
-- Djupvik, Guro: [røde dager](https://lille.snl.no/r%C3%B8de_dager) i Lille norske leksikon på snl.no. Hentet 7. april 2026.
+- Djupvik, Guro: [røde dager](https://lille.snl.no/r%C3%B8de_dager) in Lille norske leksikon at snl.no. Retrieved 7 April 2026.
 
 ## License
 
