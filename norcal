@@ -104,7 +104,6 @@ def notable_dates(year)
     [morsdag,                 "Morsdag"],
     [Date.new(year, 2, 14),  "Valentinsdag"],
     [fastelavn,               "Fastelavn"],
-    [Date.new(year, 2, 21),  "Kong Harald, #{year - 1937} år"],
     [Date.new(year, 3, 8),   "Kvinnedagen"],
     [Date.new(year, 3, 20),  "Vårjevndøgn"],
     [sommer_start,            "Sommertid start"],
