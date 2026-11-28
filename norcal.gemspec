@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name        = 'norcal'
-  s.version     = '1.6.0'
+  s.version     = '1.7.0'
   s.summary     = 'Norwegian calendar'
   s.description = 'A local Norwegian calendar with Tk GUI'
   s.authors     = ['baosen']
